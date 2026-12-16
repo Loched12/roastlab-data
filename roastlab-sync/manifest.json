@@ -13,14 +13,11 @@
       "sha": "bc8c3b3e89bdb88b893a70d125549ca7af1af0d0"
     },
     "next-live-2026-12-16-00afc76040e95ad2": {
-      "updatedAt": "2026-12-16T08:32:25.625Z",
-      "hash": "4e708b1a149fc408eacb4e8d807f415541c1fb893edf6739cf2f5d17c85a347c",
-      "sha": "a5a8b85ceb6782557df2ed11ecce9806b4551beb"
-    },
-    "roast-2026-12-16-01": {
-      "updatedAt": "2026-12-16T09:55:00Z",
-      "hash": "67f9249dbfbb79e9da470ee4a2c5c55c644fdd8be9feaf34d099b4e65fadb815"
+      "updatedAt": "2026-12-16T10:15:19.715Z",
+      "hash": "181e475971a0964d84bc6e1dff0927b817aed6a9b66d170982ffa98783d3956e"
     }
   },
-  "deleted": {}
+  "deleted": {
+    "roast-2026-12-16-01": "2026-12-16T10:17:26.608Z"
+  }
 }
