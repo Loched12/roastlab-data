@@ -10,7 +10,7 @@ Public coffee roast telemetry and batch log repository synced directly from **[R
 
 ## Included Real Roasts / 已收录实测
 
-- `RL-20261216-01` (`2026-12-16`) — Tough PH 600pro Screen Capture · 2026-12-16 烘豆机实测（待补豆名，`Charge 187°C`, `TP 01:03 / 93°C`, `Yellow 04:30 / 159°C`, `FC 06:51 / 183°C`, `Drop 07:58 / 189°C`)
+- `RL-20261216-01` (`2026-12-16`) — Ethiopia Guji Natural (Buku Abel) · 埃塞俄比亚小粒花魁 · 日晒 (`500g → 400g`, `79.1 Agtron`, `DTR 15.8%`, `NEXT Live + Tough PH 600pro 6-Track`: `Charge 187°C`, `TP 01:06 / 93°C`, `Drop 189°C`)
 - `RL-20261215-01` (`2026-12-15`) — Ethiopia Guji Natural · 埃塞俄比亚小粒花魁 · 日晒 (`500g → 400g`, `79.4 Agtron`, `DTR 7.9%`)
 - `RL-20261214-01` (`2026-12-14`) — Colombia Finca La Florida Washed Papayo · 哥伦比亚弗罗里达庄园 Papayo 发酵水洗 (`250g → 180g`, `85.3 Agtron`, `DTR 9.0%`)
 
@@ -22,7 +22,7 @@ Public coffee roast telemetry and batch log repository synced directly from **[R
 └─ roastlab-sync/
    ├─ manifest.json               # Sync index, updatedAt timestamps, deletion tombstones
    └─ roasts/
-      ├─ roast-2026-12-16-01.json
+      ├─ next-live-2026-12-16-00afc76040e95ad2.json
       ├─ roast-2026-12-15-01.json # Full batch telemetry (curves, nodes, metadata, cupping)
       └─ roast-2026-12-14-01.json
 ```
