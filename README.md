@@ -10,6 +10,8 @@ Public coffee roast telemetry and batch log repository synced directly from **[R
 
 ## Included Real Roasts / 已收录实测
 
+- `RL-20261217-02` (`2026-12-17`) — Ethiopia Guji Hambela Custom Natural · 26花魁11 · 定制日晒 (`500g → 436g`, `85.8 Agtron`, `DTR 29.2%`, `NEXT Live + Tough PH 600pro 6-Track`: `Charge 185°C`, `TP 01:17 / 112°C`, `Drop 191°C`)
+- `RL-20261217-01` (`2026-12-17`) — Ethiopia Yirgacheffe Washed G1 · 埃塞耶加雪菲水芙蓉 G1 · 水洗 (`150g → 121.4g`, `65.2 Agtron`, `DTR 18.6%`, `NEXT Live + Tough PH 600pro 6-Track`: `Charge 192°C`, `TP 01:08 / 146°C`, `Drop 217°C`)
 - `RL-20261216-01` (`2026-12-16`) — Ethiopia Guji Natural (Buku Abel) · 埃塞俄比亚小粒花魁 · 日晒 (`500g → 400g`, `79.1 Agtron`, `DTR 15.8%`, `NEXT Live + Tough PH 600pro 6-Track`: `Charge 187°C`, `TP 01:06 / 93°C`, `Drop 189°C`)
 - `RL-20261215-01` (`2026-12-15`) — Ethiopia Guji Natural · 埃塞俄比亚小粒花魁 · 日晒 (`500g → 400g`, `79.4 Agtron`, `DTR 7.9%`)
 - `RL-20261214-01` (`2026-12-14`) — Colombia Finca La Florida Washed Papayo · 哥伦比亚弗罗里达庄园 Papayo 发酵水洗 (`250g → 180g`, `85.3 Agtron`, `DTR 9.0%`)
@@ -22,6 +24,8 @@ Public coffee roast telemetry and batch log repository synced directly from **[R
 └─ roastlab-sync/
    ├─ manifest.json               # Sync index, updatedAt timestamps, deletion tombstones
    └─ roasts/
+      ├─ next-live-2026-12-17-662e5f1ee03974ca.json
+      ├─ next-live-2026-12-17-c9e72797514b858a.json
       ├─ next-live-2026-12-16-00afc76040e95ad2.json
       ├─ roast-2026-12-15-01.json # Full batch telemetry (curves, nodes, metadata, cupping)
       └─ roast-2026-12-14-01.json
